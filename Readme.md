@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/ciamshrek-mcp-auth-demos-badge.png)](https://mseep.ai/app/ciamshrek-mcp-auth-demos)
+
 # Prototype MCP Server, Client and more
 
 This repository has prototype implementations of an MCP Server, an MCP Client that supports https://github.com/modelcontextprotocol/modelcontextprotocol/pull/284. 
